@@ -1,0 +1,70 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 13:00:12,762 [    INFO] Validating 38 files
+2026-12-20 13:00:22,725 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,130 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,187 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,430 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,738 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,757 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,802 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:00:24,979 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:08,556 [    INFO] [1/38] sub-2023-01-10-14-SWF702/sub-2023-01-10-14-SWF702_ses-20230110_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:02:09,674 [    INFO] [2/38] sub-2023-01-17-01-SWF702/sub-2023-01-17-01-SWF702_ses-20230117_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:02:09,735 [    INFO] [3/38] sub-2023-01-16-08-SWF702/sub-2023-01-16-08-SWF702_ses-20230116_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:02:09,791 [    INFO] [4/38] sub-2022-06-28-07-SWF702/sub-2022-06-28-07-SWF702_ses-20220628_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:02:11,643 [    INFO] [5/38] sub-2022-06-28-01-SWF702/sub-2022-06-28-01-SWF702_ses-20220628_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:02:12,529 [    INFO] [6/38] sub-2023-01-17-14-SWF702/sub-2023-01-17-14-SWF702_ses-20230117_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:02:12,899 [    INFO] [7/38] sub-2023-01-09-15-SWF702/sub-2023-01-09-15-SWF702_ses-20230109_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:02:13,603 [    INFO] [8/38] sub-2023-01-09-22-SWF702/sub-2023-01-09-22-SWF702_ses-20230109_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:04:00,416 [    INFO] [9/38] sub-2023-01-16-01-SWF702/sub-2023-01-16-01-SWF702_ses-20230116_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:04:03,057 [    INFO] [10/38] sub-2022-06-14-13-SWF702/sub-2022-06-14-13-SWF702_ses-20220614_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:04:03,174 [    INFO] [11/38] sub-2023-01-19-15-SWF702/sub-2023-01-19-15-SWF702_ses-20230119_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:04:04,068 [    INFO] [12/38] sub-2023-01-05-18-SWF702/sub-2023-01-05-18-SWF702_ses-20230105_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:04:04,519 [    INFO] [13/38] sub-2022-07-15-12-SWF702/sub-2022-07-15-12-SWF702_ses-20220715_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:04:05,468 [    INFO] [14/38] sub-2023-01-23-08-SWF702/sub-2023-01-23-08-SWF702_ses-20230123_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:04:05,770 [    INFO] [15/38] sub-2023-01-16-22-SWF702/sub-2023-01-16-22-SWF702_ses-20230116_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:04:06,170 [    INFO] [16/38] sub-2022-07-20-01-SWF702/sub-2022-07-20-01-SWF702_ses-20220720_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:05:50,590 [    INFO] [17/38] sub-2023-01-13-07-SWF702/sub-2023-01-13-07-SWF702_ses-20230113_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:51,991 [    INFO] [18/38] sub-2023-03-07-01-SWF702/sub-2023-03-07-01-SWF702_ses-20230307_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:52,727 [    INFO] [19/38] sub-2023-01-16-15-SWF702/sub-2023-01-16-15-SWF702_ses-20230116_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:53,423 [    INFO] [20/38] sub-2023-01-17-07-SWF702/sub-2023-01-17-07-SWF702_ses-20230117_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:54,704 [    INFO] [21/38] sub-2023-01-10-07-SWF702/sub-2023-01-10-07-SWF702_ses-20230110_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:55,421 [    INFO] [22/38] sub-2022-07-26-01-SWF702/sub-2022-07-26-01-SWF702_ses-20220726_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:05:57,201 [    INFO] [23/38] sub-2023-01-06-08-SWF702/sub-2023-01-06-08-SWF702_ses-20230106_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:06:01,241 [    INFO] [24/38] sub-2022-06-14-01-SWF702/sub-2022-06-14-01-SWF702_ses-20220614_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:38,230 [    INFO] [25/38] sub-2023-01-19-08-SWF702/sub-2023-01-19-08-SWF702_ses-20230119_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:40,291 [    INFO] [26/38] sub-2023-01-18-01-SWF702/sub-2023-01-18-01-SWF702_ses-20230118_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:43,389 [    INFO] [27/38] sub-2023-01-23-01-SWF702/sub-2023-01-23-01-SWF702_ses-20230123_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:44,295 [    INFO] [28/38] sub-2022-06-14-07-SWF702/sub-2022-06-14-07-SWF702_ses-20220614_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:07:45,255 [    INFO] [29/38] sub-2022-08-02-01-SWF702/sub-2022-08-02-01-SWF702_ses-20220802_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:45,688 [    INFO] [30/38] sub-2022-07-15-06-SWF702/sub-2022-07-15-06-SWF702_ses-20220715_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:07:48,086 [    INFO] [31/38] sub-2023-01-05-01-SWF702/sub-2023-01-05-01-SWF702_ses-20230105_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:07:51,498 [    INFO] [32/38] sub-2023-01-19-22-SWF702/sub-2023-01-19-22-SWF702_ses-20230119_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:09:25,753 [    INFO] [33/38] sub-2023-01-09-28-SWF702/sub-2023-01-09-28-SWF702_ses-20230109_behavior+image+ophys.nwb: 16 issues
+2026-12-20 13:09:29,334 [    INFO] [34/38] sub-2023-01-23-21-SWF702/sub-2023-01-23-21-SWF702_ses-20230123_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:09:29,340 [    INFO] [35/38] sub-2022-12-21-06-SWF702/sub-2022-12-21-06-SWF702_ses-20221221_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:09:32,890 [    INFO] [36/38] sub-2023-01-23-15-SWF702/sub-2023-01-23-15-SWF702_ses-20230123_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:09:33,474 [    INFO] [37/38] sub-2023-01-09-08-SWF702/sub-2023-01-09-08-SWF702_ses-20230109_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:09:34,841 [    INFO] [38/38] sub-2023-01-06-01-SWF702/sub-2023-01-06-01-SWF702_ses-20230106_behavior+image+ophys.nwb: 15 issues
+2026-12-20 13:09:36,333 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 620
+By severity:
+  WARNING: 582
+  INFO: 38
+By validator:
+  nwbinspector: 582
+  dandi: 38
+By standard:
+  N/A: 582
+  DANDI-LAYOUT: 38
+2026-12-20 13:09:36,334 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-13.00.10Z-3855.log
+2026-12-20 13:09:37,086 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-13.09.37Z-14582.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
